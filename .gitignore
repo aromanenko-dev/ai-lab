@@ -218,3 +218,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Text-to-speech: downloaded voices and generated audio
+voices/
+*.wav
